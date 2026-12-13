@@ -1,0 +1,17 @@
+.venv
+__pycache__/
+dumps/*
+commands.txt
+digest.txt
+DummyDlls/**/dump.cs
+DummyDlls/**/il2cpp.h
+DummyDlls/**/script.json
+DummyDlls/**/stringliteral.json
+app.apk
+frida-server
+/DummyDlls/
+/dumps/
+/data/
+/tools/
+.cache
+
